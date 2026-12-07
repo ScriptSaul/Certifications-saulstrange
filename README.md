@@ -32,10 +32,16 @@ List of completed certifications and ongoing education 💻📚🧠
 <img width="1100" height="700" alt="LearnJavascriptCert" src="https://github.com/user-attachments/assets/f30783fb-197e-44d1-8d4e-662cfcf03d62" />
 
 
+## Advanced JavaScript
+- **Issued by:** Scrimba
+- **Verification:** [View Official Certificate](https://scrimba.com/@ScriptSaul:certs;cert2ffentAFPG3KZBFGA7Fy2KJu5Yn2v2yTY1QNjwzLwbmVKp)
+
+<img width="988" height="630" alt="AdvancedJavascript" src="https://github.com/user-attachments/assets/9d0c8c3f-bdd6-4bbd-9ec3-b736547fa906" />
+
 
 
 In Progress...
 
   - Typescript
-  - Advanced Javascript
   - Express.js
+  - Algorithms
