@@ -48,7 +48,7 @@ List of completed certifications and ongoing education 💻📚🧠
 
 
 
-<!-- In Progress... -->
+**In Progress... **
 
   - Typescript
   - Algorithms
